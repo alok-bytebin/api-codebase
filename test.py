@@ -1,1 +1,1 @@
-print('Test the data')
+print('Test')
