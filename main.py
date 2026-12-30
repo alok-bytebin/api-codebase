@@ -40,4 +40,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# If above lines are commented out, you are not calling the function
+# If above lines are commented out, you are not calling the function, important to understand.

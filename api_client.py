@@ -8,7 +8,7 @@ import requests
 API_URL = "http://4.186.26.27:8787/ecommerce"
 TABLES = ("customers", "orders", "order_items", "products")
 MAX_ATTEMPTS = 4
-# Temporary network problems, including a download that is cut off part-way.
+# Temporary network problems to solve, including a download that is cut off part-way.
 RETRYABLE_ERRORS = (
     requests.exceptions.ChunkedEncodingError,
     requests.exceptions.ConnectionError,

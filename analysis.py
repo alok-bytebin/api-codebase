@@ -1,7 +1,7 @@
 """Simple e-commerce analysis with Pandas."""
 
 from pathlib import Path
-import pandas as pd
+import pandas as pd # it helps with analysis   
 
 
 def generate_reports(customers: pd.DataFrame, orders: pd.DataFrame,
@@ -11,7 +11,7 @@ def generate_reports(customers: pd.DataFrame, orders: pd.DataFrame,
     output = Path(output_dir)
     output.mkdir(parents=True, exist_ok=True)
 
-    # Check necessary fields so missing columns produce a useful error.
+    # Check necessary fields so missing columns produce a useful errors.
     required = {
         "customers": (customers, ["customer_id", "customer_unique_id", "customer_state"]),
         "orders": (orders, ["order_id", "customer_id", "order_status"]),
