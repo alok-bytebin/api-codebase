@@ -6,7 +6,7 @@ PROJECT_DIR = Path(__file__).resolve().parent
 
 
 def generate_sales_data():
-    """Generate sample transactions and return the CSV path."""
+    """Generate transactions and return the CSV path."""
     sales = [
         [101, "2026-01-05", "Laptop", "Electronics", 2, 45000],
         [102, "2026-01-08", "Mouse", "Accessories", 5, 800],
