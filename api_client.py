@@ -1,4 +1,4 @@
-"""Retrieve AB e-commerce tables and turn JSON into Dataframe."""
+"""Retrieve e-commerce tables and turn JSON into Dataframe."""
 
 import time
 
