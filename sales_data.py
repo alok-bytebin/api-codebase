@@ -1,4 +1,4 @@
-"""Create the sales dataset for testing purposes."""
+"""Create the sales dataset for testing."""
 from pathlib import Path
 import pandas as pd
 
