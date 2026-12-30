@@ -1,4 +1,4 @@
-"""Simple-friendly e-commerce analysis with Pandas."""
+"""Simple e-commerce analysis with Pandas."""
 
 from pathlib import Path
 import pandas as pd
